@@ -1,0 +1,20 @@
+#display{
+    display: flex;
+    flex-wrap: wrap;
+    width: 397px;
+    height: 100px;
+    border: 2px solid black;
+    font-size: 50px;
+    justify-content: flex-end;
+    align-items: flex-end;
+}
+#container{
+    display: flex;
+    flex-wrap: wrap;
+    width: 400px;
+    height: 400px;
+}
+.button{
+    width: 25%;
+    font-size: 40px;
+}
